@@ -10,7 +10,7 @@ Nearly all models in Kanka are based on the concept of entities, as described in
 
 **child:** [Child object](https://github.com/thatGuySpectre/pykanka/wiki/Child-classes), depending on the Entity type.
 
-**data:** Nested Object that holds the entity data. Its parameters are:
+**data:** Nested Object that holds the Entity data. Its parameters are:
 
 * id
 * name
