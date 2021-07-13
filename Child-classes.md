@@ -86,7 +86,37 @@ def from_json(client: KankaClient, content: Union[str, dict], parent: Entity = N
 ***
 
 ```python
-def to_json()
+def post(self, json_data: str = None, **kwargs)
 ```
 
-**_returns:_** json string representing this Entity object.
+**json_data:** json string with parameters to post. Overrides existing attributes. To see accepted and required values, consult the [Kanka API documentation.](https://kanka.io/en/docs/1.0/)
+
+**kwargs** individual parameters to post. Overrides existing attributes and json_data.
+
+**_returns:_** requests.Response object
+
+***
+
+```python
+def patch(self, json_data: str = None, **kwargs)
+```
+
+**json_data:** json string with parameters to post. Overrides existing attributes. To see accepted and required values, consult the [Kanka API documentation.](https://kanka.io/en/docs/1.0/)
+
+**kwargs** individual parameters to post. Overrides existing attributes and json_data.
+
+**_returns:_** requests.Response object
+
+***
+
+```python
+def delete(self)
+```
+
+**_returns:_** requests.Response object
+
+***
+
+```python
+def get_image(self)
+```
