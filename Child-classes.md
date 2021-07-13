@@ -120,3 +120,5 @@ def delete(self)
 ```python
 def get_image(self)
 ```
+
+**_returns:_** file-like object of the Child image
