@@ -7,11 +7,13 @@ This class is the core of pykanka. It should normally be the only class initiali
 ## Initialization:
 
 ```python
-KankaClient(token: str, campaign: Union[str, int])
+KankaClient(token: str, campaign: Union[str, int], cache_duration: int)
 ```
 **token**: A Kanka API token. This is needed to access user campaigns and can be generated here: https://kanka.io/en/settings/api.
 
 **campaign**: Either a campaign ID as an integer, or a campaign name as a string. 
+
+**cache_duration** Duration in seconds for requests to be cached. Set to 0 to disable caching.
 
 ***
 
